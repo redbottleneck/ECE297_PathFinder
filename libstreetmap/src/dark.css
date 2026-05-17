@@ -1,0 +1,261 @@
+/* ===== Dark Mode CSS Styling ===== */
+
+/* Main Application Window */
+#MainWindow {
+    background: #181818;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px;
+    transition: background 0.3s ease;
+    color: #f0f0f0; /* Ensure text inside is light */
+}
+
+/* Outer Grid Container */
+#OuterGrid {
+    background: #202020;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 10px;
+    color: #f0f0f0;
+}
+
+/* Inner Grid Container */
+#InnerGrid {
+    background: #282828;
+    border: 1px solid #666;
+    border-radius: 6px;
+    padding: 8px;
+    color: #f0f0f0;
+}
+
+/* Main Drawing Area */
+.MainCanvas {
+    background: #303030;
+    border: 1px solid #777;
+    border-radius: 4px;
+    color: #f0f0f0;
+}
+         
+/*labels*/
+.GtkLabel {
+/* Background: a left-to-right gradient from black to dark gray and back */
+background-image: -gtk-gradient(radial, center center, 0, center center, 1,
+    color-stop(0, #000000),
+    color-stop(0.6, #434343),
+    color-stop(1, #000000));
+background-color: #000000; /* Fallback */
+
+padding: 8px 12px;
+color: white;
+
+border: 3px solid #005A99;
+border-radius: 50px;
+}
+
+.Headears {
+    background-color: #1c1c1c;          /* Deep, almost black background */
+    color: #ffffff;                     /* Bright white text */
+    font: bold 24px "Helvetica Neue", sans-serif; /* Large, bold font */
+    padding: 12px 20px;                 /* Spacious padding */
+    border: 2px solid #005A99;          /* Solid deep blue border */
+    border-radius: 50px;                 /* Square corners */
+}
+
+
+
+/* ===== Status Bar (Updated for Light Text) ===== */
+#StatusBar {
+    background: #222;
+    color: #f0f0f0; /* Light text for visibility */
+    font-family: sans-serif;
+    font-size: 14px;
+    padding: 4px;
+}
+
+#StatusBar, #StatusBar * {
+    color: #f0f0f0;
+}
+
+
+/* ===== Button Styles for Dark Mode ===== */
+#instructions_header_button,
+#TTS,
+#Helpbutton,
+#UpButton,
+#DownButton,
+#LeftButton,
+#RightButton,
+#ZoomInButton,
+#ZoomOutButton,
+#ZoomFitButton,
+#ProceedButton,
+#startIntersectionBtn,
+#endIntersectionBtn,
+#findIntersectionBtn {
+    background: #005A99; /* Darker blue for normal state */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 4px;
+    transition: background 0.2s ease;
+}
+#instructions_header_button:hover,
+#TTS:hover,
+#Helpbutton:hover,
+#UpButton:hover,
+#DownButton:hover,
+#LeftButton:hover,
+#RightButton:hover,
+#ZoomInButton:hover,
+#ZoomOutButton:hover,
+#ZoomFitButton:hover,
+#ProceedButton:hover,
+#startIntersectionBtn:hover,
+#endIntersectionBtn:hover,
+#findIntersectionBtn:hover {
+    background: #004477; /* Even darker blue for hover */
+}
+
+
+#darkModeSwitch2 {
+    background: transparent;
+    background-color: #444444;
+    border: 5px solid #666666;
+    border-radius: 999px;
+    transition: background-color 0.6s cubic-bezier(0.65,0,0.35,1), box-shadow 0.6s cubic-bezier(0.65,0,0.35,1);
+
+}
+
+#darkModeSwitch2 > slider {
+    background-color: #ffffff;
+    border-radius: 999px;
+    margin: 2px;
+    transition: background-color 0.6s cubic-bezier(0.65,0,0.35,1), box-shadow 0.6s cubic-bezier(0.65,0,0.35,1);
+    box-shadow: 0 2px 5px #0004;
+}
+
+
+/* ===== Search Entry Styles (Updated for Light Text) ===== */
+
+#StreetNameSearchEntry1,
+#StreetNameSearchEntry2,
+#MapSearchEntry {
+    background: #333;
+    color: #f0f0f0;                 /* Light text */
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+}
+
+#StreetNameSearchEntry1:focus,
+#StreetNameSearchEntry2:focus,
+#MapSearchEntry:focus {
+    outline: none;
+    border-color: #007ACC;
+}
+
+/* ===== Autocomplete List Styles ===== */
+
+#GtkEntryCompletion,
+#GtkListStore {
+    background: #2b2b2b;             /* Darker background for contrast */
+    color: #ffffff;
+    border: 1px solid #777;
+}
+
+GtkTreeView {
+    background: #2b2b2b;
+    color: #ffffff;
+    border: 1px solid #777;
+}
+
+GtkTreeView:selected {
+    background: #005A99;             /* Blue highlight for selection */
+    color: #ffffff;
+}
+
+/* Autocomplete List Items */
+GtkTreeView GtkCellRendererText {
+    color: #f0f0f0;                  /* Light text for readability */
+    font-size: 14px;
+}
+
+/* ===== Label Styles (Updated for Light Text) ===== */
+
+#GtkLabel {
+    color: #f0f0f0;
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+/* ===== Switch Styles ===== */
+
+
+/* ===== Dialog Box Styles ===== */
+#scrolled_window,
+#poi-dialog {
+    color: #ffffff;
+    background: #202020;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#tree_view,
+#poi-dialog-content-area {
+    color: #ffffff;
+    background: #282828;
+    border: 1px solid #666;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+/* Dialog Grid */
+#HelpPopup,
+#custom-grid {
+    color: #ffffff;
+    background: #202020;
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 15px;
+}
+
+/* Dialog Labels (Updated for Light Text) */
+#HelpPopup,
+#poi-dialog GtkLabel {
+    color: #ffffff;
+    font-family: sans-serif;
+    font-size: 16px;
+}
+
+/* Dialog List Items */
+#HelpPopup,
+#poi-dialog GtkTreeView GtkCellRendererText {
+    color: #ffffff;                 /* Light text for dialog list */
+    font-size: 14px;
+}
+
+/* Dialog Buttons */
+#MyOkButton,
+#ok_button,
+#poi-dialog button {
+    background: #007ACC;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 4px;
+    transition: background 0.2s ease;
+}
+#MyOkButton:hover,
+#ok_button:hover,
+#poi-dialog button:hover {
+    background: #005A99;
+}

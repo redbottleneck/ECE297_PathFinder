@@ -1,0 +1,11 @@
+Refactor drawing, UI setup, and POI category handling for clarity
+
+- Modularized loaddrawMap() by extracting helper functions for:
+  • Computing intersection bounds and avgLat
+  • Assigning intersection coordinates
+  • Loading street segments and features (with precomputed drawing styles)
+- Refactored act_on_mouse_click() to use a helper function (findClosestPOI) for clarity and separation of concerns
+- Split initialSetup() into helper functions to connect search entries, populate street and map lists, and connect additional UI signals
+- Updated getPOICategory() to use unordered_sets for efficient and maintainable string matching
+- Extended the POIDrawData struct to include additional attributes (phone, email, opening_hours, cuisine, wheelchair)
+- Refactored show_custom_poi_dialog() to use helper functions for attaching required and optional rows

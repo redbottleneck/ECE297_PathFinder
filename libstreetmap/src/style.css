@@ -1,0 +1,164 @@
+/* ===== Simple Elegant CSS Styling ===== */
+
+/* Main Application Window */
+#MainWindow {
+    background: #f0f0f0;              /* Light gray background */
+    border: 1px solid #ccc;           /* Subtle border */
+    border-radius: 8px;
+    padding: 10px;
+    transition: background 0.3s ease;
+  }
+  
+  /* Outer Grid Container */
+  #OuterGrid {
+    background: #ffffff;              /* White background */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+  }
+  
+  /* Inner Grid Container */
+  #InnerGrid {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px;
+  }
+  
+  /* Main Drawing Area */
+  #MainCanvas {
+    background: #eaeaea;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+  }
+  
+  /* Status Bar */
+  #StatusBar {
+    background: #ddd;
+    color: #333;
+    font-family: sans-serif;
+    font-size: 14px;
+    padding: 4px;
+  }
+  
+  /* ===== Button Styles ===== */
+  
+  /* All buttons styled by widget name */
+  #UpButton,
+  #DownButton,
+  #LeftButton,
+  #RightButton,
+  #ZoomInButton,
+  #ZoomOutButton,
+  #ZoomFitButton,
+  #ProceedButton,
+  #startIntersectionBtn,
+  #endIntersectionBtn,
+  #findIntersectionBtn {
+    background: #007ACC;             /* Primary blue */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 4px;
+    transition: background 0.2s ease;
+  }
+  
+  #UpButton:hover,
+  #DownButton:hover,
+  #LeftButton:hover,
+  #RightButton:hover,
+  #ZoomInButton:hover,
+  #ZoomOutButton:hover,
+  #ZoomFitButton:hover,
+  #ProceedButton:hover,
+  #startIntersectionBtn:hover,
+  #endIntersectionBtn:hover,
+  #findIntersectionBtn:hover {
+    background: #005A99;             /* Darker blue on hover */
+  }
+  
+  /* ===== Search Entry Styles ===== */
+  
+  /* Target search entries by ID */
+  #StreetNameSearchEntry1,
+  #StreetNameSearchEntry2,
+  #MapSearchEntry {
+    background: #ffffff;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  #StreetNameSearchEntry1:focus,
+  #StreetNameSearchEntry2:focus,
+  #MapSearchEntry:focus {
+    outline: none;
+    border-color: #007ACC;
+  }
+  
+  /* ===== Label Styles ===== */
+  
+  GtkLabel {
+    color: #333;
+    font-family: sans-serif;
+    font-size: 16px;
+  }
+  
+
+  
+  /* ===== Dialog Box Styles ===== */
+  
+  /* Dialog Window (to be set in code) */
+  #poi-dialog {
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+  }
+  
+  /* Dialog Content Area */
+  #poi-dialog-content-area {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+  }
+  
+  /* Dialog Grid (if used) */
+  #custom-grid {
+    background: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 15px;
+  }
+  
+  /* Dialog Labels */
+  #poi-dialog GtkLabel {
+    color: #333;
+    font-family: sans-serif;
+    font-size: 16px;
+  }
+  
+  /* Dialog Buttons */
+  #poi-dialog button {
+    background: #007ACC;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 4px;
+    transition: background 0.2s ease;
+  }
+  
+  #poi-dialog button:hover {
+    background: #005A99;
+  }
+  

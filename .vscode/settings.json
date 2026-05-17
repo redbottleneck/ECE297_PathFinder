@@ -1,0 +1,210 @@
+{
+  "makefile.configurations": [
+    {
+      "name": "Release",
+      "makeArgs": [
+        "CONF=release"
+      ]
+    },
+    {
+      "name": "Debug",
+      "makeArgs": [
+        "CONF=debug"
+      ]
+    },
+    {
+      "name": "DebugCheck",
+      "makeArgs": [
+        "CONF=debug_check"
+      ]
+    },
+    {
+      "name": "Profile",
+      "makeArgs": [
+        "CONF=profile"
+      ]
+    },
+    {
+      "name": "UnitTest_Release",
+      "makeArgs": [
+        "CONF=release"
+      ]
+    },
+    {
+      "name": "UnitTest_Debug",
+      "makeArgs": [
+        "CONF=debug"
+      ]
+    },
+    {
+      "name": "UnitTest_DebugCheck",
+      "makeArgs": [
+        "CONF=debug_check"
+      ]
+    }
+  ],
+  "makefile.launchConfigurations": [
+    {
+      "cwd": "${workspaceFolder}",
+      "binaryPath": "./mapper",
+      "binaryArgs": []
+    },
+    {
+      "cwd": "${workspaceFolder}",
+      "binaryPath": "./test_libstreetmap",
+      "binaryArgs": []
+    },
+    {
+      "cwd": "/nfs/ug/homes-0/g/gantenik/ece297/work/mapper/build/release",
+      "binaryPath": "/nfs/ug/homes-0/g/gantenik/ece297/work/mapper/build/release/mapper",
+      "binaryArgs": []
+    },
+    {
+      "cwd": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/release",
+      "binaryPath": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/release/test_libstreetmap",
+      "binaryArgs": []
+    },
+    {
+      "cwd": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/release",
+      "binaryPath": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/release/mapper",
+      "binaryArgs": []
+    },
+    {
+      "cwd": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/debug",
+      "binaryPath": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/debug/test_libstreetmap",
+      "binaryArgs": []
+    },
+    {
+      "cwd": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/debug",
+      "binaryPath": "/nfs/ug/homes-3/d/dannyand/ece297/work/mapper/build/debug/mapper",
+      "binaryArgs": []
+    }
+  ],
+  "files.associations": {
+    "*.tcc": "cpp",
+    "cctype": "cpp",
+    "clocale": "cpp",
+    "cmath": "cpp",
+    "compare": "cpp",
+    "concepts": "cpp",
+    "cstdint": "cpp",
+    "cstdio": "cpp",
+    "cstdlib": "cpp",
+    "cwchar": "cpp",
+    "vector": "cpp",
+    "exception": "cpp",
+    "initializer_list": "cpp",
+    "iosfwd": "cpp",
+    "limits": "cpp",
+    "new": "cpp",
+    "numbers": "cpp",
+    "string": "cpp",
+    "string_view": "cpp",
+    "type_traits": "cpp",
+    "typeinfo": "cpp",
+    "utility": "cpp",
+    "unordered_set": "cpp",
+    "array": "cpp",
+    "atomic": "cpp",
+    "bit": "cpp",
+    "chrono": "cpp",
+    "ctime": "cpp",
+    "cwctype": "cpp",
+    "deque": "cpp",
+    "map": "cpp",
+    "unordered_map": "cpp",
+    "functional": "cpp",
+    "iostream": "cpp",
+    "istream": "cpp",
+    "memory": "cpp",
+    "ostream": "cpp",
+    "ratio": "cpp",
+    "semaphore": "cpp",
+    "sstream": "cpp",
+    "stdexcept": "cpp",
+    "stop_token": "cpp",
+    "streambuf": "cpp",
+    "system_error": "cpp",
+    "thread": "cpp",
+    "tuple": "cpp",
+    "codecvt": "cpp",
+    "iomanip": "cpp",
+    "csetjmp": "cpp",
+    "cstddef": "cpp",
+    "numeric": "cpp",
+    "cstdarg": "cpp",
+    "cstring": "cpp",
+    "bitset": "cpp",
+    "cinttypes": "cpp",
+    "condition_variable": "cpp",
+    "list": "cpp",
+    "set": "cpp",
+    "algorithm": "cpp",
+    "iterator": "cpp",
+    "memory_resource": "cpp",
+    "random": "cpp",
+    "mutex": "cpp",
+    "shared_mutex": "cpp",
+    "*.inc": "cpp",
+    "*.def": "cpp",
+    "future": "cpp"
+  },
+  "editor.defaultFormatter": "formulahendry.code-runner",
+  "C_Cpp_Runner.cCompilerPath": "gcc",
+  "C_Cpp_Runner.cppCompilerPath": "g++",
+  "C_Cpp_Runner.debuggerPath": "gdb",
+  "C_Cpp_Runner.cStandard": "",
+  "C_Cpp_Runner.cppStandard": "",
+  "C_Cpp_Runner.msvcBatchPath": "C:/Program Files/Microsoft Visual Studio/VR_NR/Community/VC/Auxiliary/Build/vcvarsall.bat",
+  "C_Cpp_Runner.useMsvc": false,
+  "C_Cpp_Runner.warnings": [
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Wshadow",
+    "-Wformat=2",
+    "-Wcast-align",
+    "-Wconversion",
+    "-Wsign-conversion",
+    "-Wnull-dereference"
+  ],
+  "C_Cpp_Runner.msvcWarnings": [
+    "/W4",
+    "/permissive-",
+    "/w14242",
+    "/w14287",
+    "/w14296",
+    "/w14311",
+    "/w14826",
+    "/w44062",
+    "/w44242",
+    "/w14905",
+    "/w14906",
+    "/w14263",
+    "/w44265",
+    "/w14928"
+  ],
+  "C_Cpp_Runner.enableWarnings": true,
+  "C_Cpp_Runner.warningsAsError": false,
+  "C_Cpp_Runner.compilerArgs": [],
+  "C_Cpp_Runner.linkerArgs": [],
+  "C_Cpp_Runner.includePaths": [],
+  "C_Cpp_Runner.includeSearch": [
+    "*",
+    "**/*"
+  ],
+  "C_Cpp_Runner.excludeSearch": [
+    "**/build",
+    "**/build/**",
+    "**/.*",
+    "**/.*/**",
+    "**/.vscode",
+    "**/.vscode/**"
+  ],
+  "C_Cpp_Runner.useAddressSanitizer": false,
+  "C_Cpp_Runner.useUndefinedSanitizer": false,
+  "C_Cpp_Runner.useLeakSanitizer": false,
+  "C_Cpp_Runner.showCompilationTime": false,
+  "C_Cpp_Runner.useLinkTimeOptimization": false,
+  "C_Cpp_Runner.msvcSecureNoWarnings": false
+}

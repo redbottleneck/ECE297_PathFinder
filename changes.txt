@@ -1,0 +1,9 @@
+Refine UI layout, enlarge window, and improve switch handling
+
+- Increase the main window default size to 1600×1200 and enable hiding the title bar when maximized.
+- Replace `#MainCanvas` with `.MainCanvas` in dark/light CSS for consistent canvas styling.
+- Unify switch references: rename `darkModeSwitch` → `darkModeSwitch2` and update "state-set" callbacks to return FALSE for proper animation.
+- Introduce a “ProceedButton” (Zoom Fit) and refine other UI element IDs (`findIntersectionBtn2` → `mapper`, etc.).
+- Modify the label and overlay structure to show route instructions with a stylable header (`#instructions_header_button`).
+- Remove old `.GtkLabel` gradient overrides and clean up leftover placeholders.
+- Adjust bounding box logic in path drawing to use `zoomToPoints()` for consistent viewport handling.

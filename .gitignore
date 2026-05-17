@@ -1,0 +1,26 @@
+nbproject
+.nbproject_*
+.project
+.cproject
+build
+mapper
+libstreetmap.a
+test_libstreetmap
+**/.nfs*
+null.d
+libstreetmap/tests/.old_tests
+text.c
+text.c
+nbproject
+.nbproject_*
+build
+mapper
+libstreetmap.a
+test_libstreetmap
+null.d
+libstreetmap/tests/.old_tests
+perf.data
+<<<<<<< HEAD
+=======
+perf.data
+>>>>>>> 4847a882d6b2047b9583e0c4e51ecec300a68f84

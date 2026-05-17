@@ -1,0 +1,239 @@
+/* ===== Simple Elegant CSS Styling ===== */
+
+/* Main Application Window */
+#MainWindow {
+    background: #f0f0f0;              /* Light gray background */
+    border: 1px solid #ccc;           /* Subtle border */
+    border-radius: 8px;
+    padding: 10px;
+    transition: background 0.3s ease;
+    color: #000000; /* Ensure text inside is dark */
+  }
+  
+  /* Outer Grid Container */
+  #OuterGrid {
+    background: #ffffff;              /* White background */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    color: #000000;
+  }
+  
+  /* Inner Grid Container */
+  #InnerGrid {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px;
+    color: #000000;
+  }
+  
+  /* Main Drawing Area */
+  .MainCanvas {
+    background: #eaeaea;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    color: #000000;
+  }
+  
+  /* Status Bar */
+  #StatusBar {
+    background: #ddd;
+    color: #333;
+    font-family: sans-serif;
+    font-size: 14px;
+    padding: 4px;
+    color: #000000;
+  }
+
+  #StatusBar, #StatusBar * {
+    color: #000000;
+}
+
+  
+  /*labels*/
+  .GtkLabel {
+    background-image: -gtk-gradient(radial, center center, 0, center center, 1,
+    color-stop(0, #ffffff),
+    color-stop(0.6, #eaeaea),
+    color-stop(1, #ffffff));
+    background-color: #000000; /* Fallback */
+    
+    padding: 8px 12px;
+    color: #000000;
+    
+    border: 3px solid #007ACC;
+    border-radius: 50px;}
+
+    .Headears {
+      background-color: #ffffff;          /* White background */
+      color: #333333;                     /* Dark text for contrast */
+      font: bold 24px "Helvetica Neue", sans-serif; /* Large, bold font */
+      padding: 12px 20px;                 /* Generous padding */
+      border: 2px solid #007ACC;          /* Solid blue border */
+      border-radius: 50px;    }
+
+  /* ===== Button Styles ===== */
+  
+  /* All buttons styled by widget name */
+  #instructions_header_button,
+  #close_button,
+  #TTS,
+  #Helpbutton,
+  #startIntersectionBtn,
+  #endIntersectionBtn,
+  #UpButton,
+  #DownButton,
+  #LeftButton,
+  #RightButton,
+  #ZoomInButton,
+  #ZoomOutButton,
+  #ZoomFitButton,
+  #ProceedButton,
+  #startIntersectionBtn,
+  #endIntersectionBtn,
+  #findIntersectionBtn {
+    background: #007ACC;             /* Primary blue */
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 4px;
+    transition: background 0.2s ease;
+  }
+  #instructions_header_button:hover,
+  #close_button:hover,
+  #Helpbutton:hover,
+  #TTS:hover,
+  #startIntersectionBtn:hover,
+  #endIntersectionBtn:hover,
+  #UpButton:hover,
+  #DownButton:hover,
+  #LeftButton:hover,
+  #RightButton:hover,
+  #ZoomInButton:hover,
+  #ZoomOutButton:hover,
+  #ZoomFitButton:hover,
+  #ProceedButton:hover,
+  #startIntersectionBtn:hover,
+  #endIntersectionBtn:hover,
+  #findIntersectionBtn:hover {
+    background: #005A99;             /* Darker blue on hover */
+  }
+  
+
+  #darkModeSwitch2 {
+    background: transparent;
+    background-color: #dddddd;
+    border: 5px solid #999999;
+    border-radius: 999px;
+    transition: background-color 0.6s cubic-bezier(0.65,0,0.35,1), box-shadow 0.6s cubic-bezier(0.65,0,0.35,1);
+
+}
+
+
+
+#darkModeSwitch2 > slider {
+  background-color: #f8f8f8;
+  border-radius: 999px;
+  margin: 2px;
+  transition: background-color 0.6s cubic-bezier(0.65,0,0.35,1), box-shadow 0.6s cubic-bezier(0.65,0,0.35,1);
+  box-shadow: 0 2px 5px #0002;
+}
+
+  /* ===== Search Entry Styles ===== */
+  
+  /* Target search entries by ID */
+  #StreetNameSearchEntry1,
+  #StreetNameSearchEntry2,
+  #MapSearchEntry {
+    background: #ffffff;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s ease;
+  }
+  
+  #StreetNameSearchEntry1:focus,
+  #StreetNameSearchEntry2:focus,
+  #MapSearchEntry:focus {
+    outline: none;
+    border-color: #007ACC;
+  }
+  
+  /* ===== Label Styles ===== */
+  
+  GtkLabel {
+    color: #333;
+    font-family: sans-serif;
+    font-size: 16px;
+  }
+  
+  /* ===== Switch Styles ===== */
+  
+  /* ===== Dialog Box Styles ===== */
+  
+  /* Dialog Window (to be set in code) */
+  #HelpPopup,
+  #scrolled_window,
+  #poi-dialog {
+    background: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    color: black;
+  }
+  
+  /* Dialog Content Area */
+  #HelpPopup,
+  #tree_view,
+  #poi-dialog-content-area {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    color: black;
+  }
+  
+  /* Dialog Grid (if used) */
+  #HelpPopup,
+  #custom-grid {
+    background: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    padding: 15px;
+    color: black;
+  }
+  
+  /* Dialog Labels */
+  #HelpPopup,
+  #poi-dialog GtkLabel {
+    color: #333;
+    font-family: sans-serif;
+    font-size: 16px;
+  }
+  
+  /* Dialog Buttons */
+  #MyOkButton,
+  #ok_button,
+  #poi-dialog button {
+    background: #007ACC;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: sans-serif;
+    font-size: 14px;
+    margin: 4px;
+    transition: background 0.2s ease;
+  }
+  #MyOkButton:hover,
+  #ok_button:hover,
+  #poi-dialog button:hover {
+    background: #005A99;
+  }
+  
